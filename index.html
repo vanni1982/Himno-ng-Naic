@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naic at Cavite Hymn Download Page</title>
+    <!-- Tamang Google Fonts link para sa Poppins -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e0eafc, #cfdef3);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .header-title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header-title p {
+            font-size: 14px;
+            color: #666666;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        .header-title h1 {
+            font-size: 32px;
+            color: #333333;
+            font-weight: 700;
+        }
+
+        /* Container para nakagitna ang MP3 card */
+        .cards-container {
+            display: flex;
+            gap: 25px;
+            max-width: 850px;
+            width: 100%;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            flex: 1;
+            min-width: 280px;
+            max-width: 380px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon-container {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        /* Kulay para sa MP3 (Blue) */
+        .mp3-card .icon-container {
+            color: #4a90e2;
+        }
+
+        .mp3-card .download-btn {
+            background: #4a90e2;
+            box-shadow: 0 5px 15px rgba(74, 144, 226, 0.4);
+        }
+
+        .mp3-card .download-btn:hover {
+            background: #357abd;
+            box-shadow: 0 8px 20px rgba(74, 144, 226, 0.6);
+        }
+
+        h2 {
+            font-size: 22px;
+            color: #333333;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .description {
+            font-size: 14px;
+            color: #777777;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .download-btn:active {
+            transform: translateY(2px);
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 12px;
+            color: #778899;
+            text-align: center;
+        }
+
+        .blinking-letters {
+            animation: randomBlink 0.33s ease-in-out infinite;
+        }
+
+        @keyframes randomBlink {
+            0%, 100% {
+                opacity: 1;
+                color: hsl(0, 100%, 50%);
+            }
+            33% {
+                color: hsl(120, 100%, 50%);
+            }
+            50% {
+                opacity: 0;
+            }
+            66% {
+                color: hsl(240, 100%, 50%);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-title">
+        <p>Kanta Para Mag Download</p>
+        <h1>Naic Hymn <br> (minus one)</h1>
+    </div>
+
+    <div class="cards-container">
+        <!-- CARD O PILIAN PARA SA MP3 -->
+        <div class="card mp3-card">
+            <div>
+                <div class="icon-container">🎵</div>
+                <h2>MP3 Audio</h2>
+                <p class="description">I-download ang minus one na bersyon para sa pakikinig o pagpa-practice ng kanta kahit walang internet.</p>
+            </div>
+            <!-- Nakaturo sa iyong MP3 file -->
+            <a href="Himno_ng_Naic_minus_one.mp3" class="download-btn" download="Himno_ng_Naic_minus_one.mp3">
+                📥 I-download ang MP3
+            </a>
+        </div>
+    </div>
+
+    <div class="footer">
+        Inihanda para sa choir praktis.
+    </div>
+
+    <br>
+
+    <h1 class="blinking-letters">By: VANNI</h1>
+
+</body>
+</html>
